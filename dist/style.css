@@ -129,3 +129,14 @@ background:radial-gradient(ellipse at 66% 35%,#ffffffd9,transparent 46%),linear-
  .productPic .motion{bottom:15px}
 }
 @media(prefers-reduced-motion:reduce){#hero .copy>*,.studio canvas{animation:none!important}}
+.studio .flip{position:absolute;right:calc(2% + 50px);bottom:3.1%;height:42px;min-width:50px;border:1px solid #28232159;border-radius:24px;color:#24221f;font-size:14px;font-weight:500}
+.studio .flip:hover{background:#ffffffa1}
+.studio:not(.ready) :is(.motion,.spinHint,.flip){visibility:hidden}
+.studio:not(.ready) canvas{animation:none;opacity:0}
+.studio>img{object-fit:contain;max-width:100%;height:100%;margin:auto}
+@media(max-width:700px){
+ .studio .flip{right:calc(5% + 49px);bottom:-2%}
+ .productPic .flip{bottom:15px}
+ .set .flip,.set .motion{bottom:0}
+ .set .spinHint{bottom:2.5%;left:6%;transform:none;gap:6px;font-size:.8rem}
+}

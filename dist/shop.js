@@ -52,7 +52,7 @@ function studio(p){
  return `<div class="studio">
  <div class="ground"></div>
  <canvas role="img" tabindex="0" aria-label="3D illustration of ${p.name}. Drag or use the left and right arrows to rotate. Space pauses motion."></canvas>
- <div class="spinHint"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M8 6c-3 1-6 3-6 6 0 4 7 7 16 7s16-3 16-7-7-7-16-7h-5m5-4-5 4 5 4"/></svg>Drag to rotate</div><button class="motion" aria-label="Pause rotation"></button></div>`
+ <div class="spinHint"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M8 6c-3 1-6 3-6 6 0 4 7 7 16 7s16-3 16-7-7-7-16-7h-5m5-4-5 4 5 4"/></svg>Drag to rotate</div><button class="flip" aria-label="Turn garment 180 degrees" title="Turn garment 180 degrees">180°</button><button class="motion" aria-label="Pause rotation"></button></div>`
 }
 function banner(){
  unmount();
